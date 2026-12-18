@@ -114,6 +114,8 @@ class renderer extends plugin_renderer_base {
         $showlink = $this->create_grouping_link('show', $grouping->id, false);
         $hidelink = $this->create_grouping_link('hide', $grouping->id, false);
 
+        $groupslist = '';
+
         if (!empty($groups)) {
             $groupitems = [];
 
